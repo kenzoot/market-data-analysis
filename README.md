@@ -22,4 +22,4 @@ export MARKET_DATA_DIR=/path/to/data
 jupyter lab market_data_analysis.ipynb
 ```
 
-Figures are saved to `figures/` (or `FIG_DIR`).
+Figures are saved to `figures/` (or `FIG_DIR`). They use the Source Sans 3 font if it is installed (free on Google Fonts); otherwise matplotlib falls back to DejaVu Sans.
